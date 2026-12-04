@@ -7,11 +7,11 @@ cv:
   sections:
     RESEARCH INTERESTS:
       - bullet: >-
-          <strong>Functional polymers and soft materials:</strong> polymer network architecture, interfacial interactions, and mechanical and optical properties
+          <strong>Surfaces &amp; Interfaces:</strong> Surface chemistry and wetting, interfacial energetics, adhesion and mechanics, and nanoparticle–polymer interactions governing particle dispersion, transport, and interfacial enrichment.
       - bullet: >-
-          <strong>Polymer nanocomposites and hierarchical structures:</strong> particle organization, directed assembly, and spatial control of material properties
+          <strong>Processing–Structure–Property Relationships:</strong> Rheology, flow-induced alignment, coating, and processing-induced structure formation governing the mechanical, viscoelastic, and optical properties of polymer materials.
       - bullet: >-
-          <strong>Processing–structure–property relationships:</strong> rheology, coating and patterning, and multiscale structure formation in polymeric materials
+          <strong>Polymer Science &amp; Soft Matter Physics:</strong> Polymer synthesis and molecular architecture, network formation, self-assembly, thermodynamics, and structural dynamics for the rational design of functional polymer materials.
     EDUCATION:
       - date_range: Mar 2025 – Present
         title: Soongsil University
@@ -21,7 +21,7 @@ cv:
         highlights:
           - "GPA: 4.50/4.50"
           - "Advisor: Jun Hyup Lee"
-      - date_range: Mar 2021 – Feb 2025
+      - date_range: Mar 2019 – Feb 2025
         title: Soongsil University
         location: Seoul, South Korea
         subtitle: B.S. in Chemical Engineering
@@ -31,31 +31,31 @@ cv:
           - Undergraduate Research Assistant, Nano/Micro Engineering Laboratory, Dec 2023 – Feb 2025
     PUBLICATIONS:
       - bullet: >-
-          <strong>HR. Park</strong>, JW. Kim and JH. Lee*, Development of Impact-Resistant Pressure-Sensitive Adhesive Based on Thermally Assisted Surface Enrichment of Modified Silica Nanoparticles. Manuscript in preparation.
+          <strong>H.R. Park</strong>, J.W. Kim and J.H. Lee*, Development of Impact-Resistant Pressure-Sensitive Adhesive Based on Thermally Assisted Surface Enrichment of Modified Silica Nanoparticles. Manuscript in preparation (M.S. thesis).
         year: 2026
       - bullet: >-
-          <strong>HR. Park</strong><sup><strong>†</strong></sup>, JW. Kim<sup>†</sup>, JI. An<sup>†</sup>, WJ. Choi, YE. Yun and JH. Lee*, A Synergistic Dual-Network Strategy for Highly Recoverable and Optically Transparent Acrylic Adhesive Films. <em>ACS Applied Polymer Materials</em>, Under Revision.
+          <strong>H.R. Park</strong><sup><strong>†</strong></sup>, J.W. Kim<sup>†</sup>, J.I. An<sup>†</sup>, W.J. Choi, Y.E. Yun and J.H. Lee*, A Synergistic Dual-Network Strategy for Highly Recoverable and Optically Transparent Acrylic Adhesive Films. <em>ACS Applied Polymer Materials</em>, Under revision.
         year: 2026
         impact_factor: "4.8"
         jcr_top: "22.9"
       - bullet: >-
-          JW. Kim<sup><strong>†</strong></sup>, <strong>HR. Park</strong><sup><strong>†</strong></sup>, WJ. Choi, YE. Yun and JH. Lee*, Deciphering the long-term failure mechanism of the sealing framework in a proton exchange membrane fuel cell by assessing multi-stress degradation under accelerated simulated operating conditions. <em>Chemical Engineering Journal</em>, 2026, 538, 177005. <a href="https://doi.org/10.1016/j.cej.2026.177005">10.1016/j.cej.2026.177005</a>
+          J.W. Kim<sup><strong>†</strong></sup>, <strong>H.R. Park</strong><sup><strong>†</strong></sup>, W.J. Choi, Y.E. Yun and J.H. Lee*, Deciphering the long-term failure mechanism of the sealing framework in a proton exchange membrane fuel cell by assessing multi-stress degradation under accelerated simulated operating conditions. <em>Chemical Engineering Journal</em>, 2026, 538, 177005. <a href="https://doi.org/10.1016/j.cej.2026.177005">10.1016/j.cej.2026.177005</a>
         year: 2026
         impact_factor: "13.2"
         jcr_top: "3"
       - bullet: >-
-          JW. Kim<sup><strong>†</strong></sup>, DH. Kim<sup><strong>†</strong></sup>, <strong>HR. Park</strong>, GJ. Shin and JH. Lee*, Temperature-mediated controllable colorless polymer nanocomposite adhesives with remarkable optical transparency using sodium bicarbonate-embedded thermosensitive nanoparticles. <em>Chemical Engineering Journal</em>, 2025, 516, 164090. <a href="https://doi.org/10.1016/j.cej.2025.164090">10.1016/j.cej.2025.164090</a>
+          J.W. Kim<sup><strong>†</strong></sup>, D.H. Kim<sup><strong>†</strong></sup>, <strong>H.R. Park</strong>, G.J. Shin and J.H. Lee*, Temperature-mediated controllable colorless polymer nanocomposite adhesives with remarkable optical transparency using sodium bicarbonate-embedded thermosensitive nanoparticles. <em>Chemical Engineering Journal</em>, 2025, 516, 164090. <a href="https://doi.org/10.1016/j.cej.2025.164090">10.1016/j.cej.2025.164090</a>
         year: 2025
         impact_factor: "13.4"
         jcr_top: "3.1"
       - bullet: >-
-          SY. Yang<sup><strong>†</strong></sup>, JW. Kim<sup><strong>†</strong></sup>, <strong>HR. Park</strong>, GJ. Shin and JH. Lee*, Highly stretchable and transparent hybrid double-network acrylic nanocomposite adhesive based on the synergy between stretchable silica nanoparticles and multifunctional dual crosslinkers. <em>European Polymer Journal</em>, 2025, 235, 114071. <a href="https://doi.org/10.1016/j.eurpolymj.2025.114071">10.1016/j.eurpolymj.2025.114071</a>
+          S.Y. Yang<sup><strong>†</strong></sup>, J.W. Kim<sup><strong>†</strong></sup>, <strong>H.R. Park</strong>, G.J. Shin and J.H. Lee*, Highly stretchable and transparent hybrid double-network acrylic nanocomposite adhesive based on the synergy between stretchable silica nanoparticles and multifunctional dual crosslinkers. <em>European Polymer Journal</em>, 2025, 235, 114071. <a href="https://doi.org/10.1016/j.eurpolymj.2025.114071">10.1016/j.eurpolymj.2025.114071</a>
         year: 2025
         impact_factor: "5.8"
         jcr_top: "8.9"
     PATENT APPLICATIONS:
       - bullet: >-
-          JH. Lee, JW. Kim and <strong>HR. Park</strong>, Korean Patent Application No. 10-2026-0040065, filed March 5, 2026.
+          J.H. Lee, J.W. Kim and <strong>H.R. Park</strong>, Korean Patent Application No. 10-2026-0040065, filed March 5, 2026.
     GRANTS & FELLOWSHIPS:
       - date_range: Sep 2025 – Aug 2026
         title: Master’s Research Grant, National Research Foundation of Korea (NRF)
@@ -64,38 +64,38 @@ cv:
     RESEARCH EXPERIENCE:
       - date_range: Jun 2024 – Present
         title: Development of Surface-Segregated Nanocomposite Adhesives and Overcoat Films for Impact Resistance
-        subtitle: M.S. Thesis Research, Sponsored by Nissan Chemical Korea
+        subtitle: Sponsored by Nissan Chemical Korea
         subtitle_italic: true
         highlights:
-          - Investigated the mechanisms governing nanoparticle surface segregation by testing the roles of surface-energy differences, thermal effects, and particle–resin compatibility through targeted control experiments.
-          - Designed surface-functionalized nanoparticle/PSA formulations to control particle enrichment, achieving a 20% improvement in impact resistance and contributing to a Korean patent application.
-          - Extended the surface-segregation strategy to overcoat films with hard-surface/soft-bulk mechanical gradients and correlated nanoparticle distribution with mechanical and optical properties using SEM/EDS, nanoindentation, ball-drop testing, and UV–Vis spectroscopy.
+          - "Year 1 (M.S. thesis): Proposed silica nanoparticle surface enrichment for impact-resistant PSAs; tested substrate arrangements and heating configurations to assess interfacial preference."
+          - Developed surface-modified silica nanoparticles and solvent-free acrylic resin formulations, achieving a 10.5% increase in ball-drop threshold height over an unheated film at the same particle loading and contributing to a Korean patent application.
+          - "Year 2 (Overcoat): Investigating surface enrichment for hard-surface/soft-bulk mechanical gradients and evaluating nanoparticle distribution and properties using SEM/EDS and nanoindentation."
       - date_range: Jul 2026 – Present
         title: Development of High-Impact-Resistant Pressure-Sensitive Adhesives via Shear Flow-Induced Nano-Alignment of Nanorods
         subtitle: Sponsored by Samsung Display Corporation
         subtitle_italic: true
         highlights:
-          - Designed and conducted systematic studies of anisotropic nanoparticle morphology to elucidate shear-induced nanorod alignment in polymer resin formulations.
-          - Optimized nanoparticle loading, resin viscosity, and blade/roll-to-roll coating parameters to balance optical transparency, haze, adhesion, and impact resistance.
+          - Initiated the research proposal in Oct 2024 and conducted pre-project feasibility experiments beginning in Jun 2025 to evaluate shear-induced nanorod alignment.
+          - Investigating how resin viscosity, resin–particle interactions, and coating-induced shear affect nanorod alignment and its retention, with implications for optical and mechanical properties.
       - date_range: Jul 2024 – Present
         title: Development of Highly Durable Adhesive for Fuel Cell MEA and Reliability Evaluation Method
         subtitle: Sponsored by Hyundai Motor Group
         subtitle_italic: true
         highlights:
-          - Designed and executed accelerated multi-stress degradation protocols to evaluate the long-term durability of polymeric sealing materials for fuel-cell MEAs.
-          - Formulated and optimized adhesive resin systems and their rheological properties for jetting, screen printing, and spray-coating processes.
-      - date_range: May 2026 – Aug 2026
+          - "Years 1–2: Designed and executed accelerated multi-stress degradation protocols to evaluate the long-term durability of polymeric sealing materials for fuel-cell MEAs."
+          - "Year 2: Separately developed process-compatible resin formulations, tailoring viscosity and flow behavior for jetting, screen printing, and spray coating."
+      - date_range: Jun 2024 – Aug 2026
         title: Development of Highly Recoverable Dual-Network Acrylic Adhesive Films for Flexible Displays
         highlights:
-          - Developed dual-network acrylic adhesive films using elastic nano-crosslinkers and molecular-bridge crosslinking to improve mechanical recovery while maintaining optical transparency and adhesion.
-          - Designed UTM-based stress-relaxation, strain-recovery, and cyclic loading–unloading tests across multiple strain and cycle conditions to evaluate viscoelastic response and cyclic mechanical stability.
-      - date_range: Sep 2025 – Aug 2026
+          - Developed dual-network acrylic adhesive films combining molecular crosslinkers and silica nanoparticles grafted with flexible, photoreactive polymer chains to improve mechanical recovery while maintaining optical transparency and adhesion.
+          - Designed and conducted stress-relaxation, strain-recovery, and cyclic loading–unloading tests to evaluate viscoelastic response and stability under repeated deformation.
+      - date_range: Sep 2025 – Present
         title: Development of Stretchable and Transparent Optical Films with Biomimetic Surface Patterns for Free-form Displays
         subtitle: Supported by the NRF Master’s Research Grant
         subtitle_italic: true
         highlights:
-          - Designed and synthesized highly stretchable, transparent polyurethane acrylate (PUA) resin systems for bioinspired free-form display applications.
-          - Investigated an inkjet-based micropatterning process for stretchable optical films, targeting an elongation of >600%, immediate strain recovery of >90%, and optical transmittance of >90%.
+          - Developed polyurethane acrylate (PUA) formulations and am continuing to refine their mechanical and optical properties for stretchable display applications.
+          - Investigating an inkjet-based micropatterning process for stretchable optical films, targeting an elongation of >600%, immediate strain recovery of >90%, and optical transmittance of >90%.
       - date_range: Mar 2026 – Present
         title: High-Resolution Patterning of Ferromagnetic Particles in Organic Thin Films Using a Tunable Magnetic Polarity Array Based on the Magnetic Trapping Effect
         subtitle: Sponsored by the Ministry of Science and ICT (MSIT) of Korea
@@ -141,7 +141,7 @@ cv:
       - bullet: >-
           <strong>Software &amp; Data Analysis:</strong> OriginPro, SigmaPlot, ImageJ, Rhino; rheological analysis, particle-distribution analysis, structure–property relationship analysis
     ADDITIONAL EXPERIENCE:
-      - date_range: Dec 2019 – Jul 2023
+      - date_range: Dec 2018 – Jul 2023
         title: Chemistry Assessment Development Team Lead
         subtitle: VERADI Co., Ltd.
         subtitle_italic: true
@@ -149,7 +149,7 @@ cv:
         location_on_subtitle: true
         highlights:
           - Developed and reviewed high school chemistry practice assessment items for Korea’s national college entrance examination (CSAT), focusing on scientific accuracy, clarity, and difficulty calibration.
-          - Led the chemistry item-development team, coordinating question writing, peer review, revision, and quality control for published chemistry mock-exam materials, including the <em>Helios</em> series.
+          - Led the chemistry item-development team, coordinating question writing, peer review, revision, and quality control for published chemistry mock-exam materials, including the <em>HELIOS</em> series.
     VOLUNTEER EXPERIENCE:
       - date_range: Sep 2023 – Apr 2024
         title: Volunteer
