@@ -3,7 +3,8 @@ layout: page
 permalink: /beyond-the-cv/
 title: Beyond the CV
 description: The story behind why I chose research.
-nav: true
+nav: false
+published: false
 nav_order: 4
 _styles: |
   .post:has(.research-journey) > .post-header { margin-bottom: 1.75rem; }
