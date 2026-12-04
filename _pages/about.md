@@ -33,20 +33,20 @@ research_project_links:
   assembly:
     - label: Surface Segregation
       id: surface-segregation-of-nanoparticles
-    - label: Shear-Directed Alignment
-      id: shear-directed-nanorod-alignment
-    - label: Magnetic Particle Patterning
-      id: magnetic-field-directed-particle-patterning
-  reliability:
-    - label: Fuel-Cell Reliability
-      id: fuel-cell-adhesive-durability
     - label: Dual-Network Adhesives
       id: dual-network-acrylic-adhesives
-  processing:
+    - label: Fuel-Cell Reliability
+      id: fuel-cell-adhesive-durability
+  reliability:
     - label: Surface Segregation
       id: surface-segregation-of-nanoparticles
     - label: Shear-Directed Alignment
       id: shear-directed-nanorod-alignment
+    - label: Magnetic Particle Patterning
+      id: magnetic-field-directed-particle-patterning
+  processing:
+    - label: Dual-Network Adhesives
+      id: dual-network-acrylic-adhesives
     - label: Stretchable Optical Films
       id: stretchable-optical-films-nrf-project
 ---
@@ -128,8 +128,8 @@ document.addEventListener("DOMContentLoaded", () => {
   <p class="research-introduction">My research interests span three closely connected areas.</p>
 
   <section class="about-research-area" aria-labelledby="assembly-heading">
-    <h3 id="assembly-heading">Directed particle assembly and patterning in polymer thin films</h3>
-    <p>I investigate how spontaneous surface segregation, shear-induced alignment, and field-directed assembly can be used to control particle position and orientation and create anisotropic, gradient, and spatially organized structures.</p>
+    <h3 id="assembly-heading">Surfaces &amp; Interfaces</h3>
+    <p>I investigate how surface chemistry, interfacial energetics, and particle–polymer interactions govern nanoparticle dispersion, transport, and interfacial enrichment. I am also interested in how interfacial adhesion and mechanics influence material performance and durability.</p>
     <p class="related-projects">
       Related projects:
       {% for project in page.research_project_links.assembly %}
@@ -139,8 +139,8 @@ document.addEventListener("DOMContentLoaded", () => {
   </section>
 
   <section class="about-research-area" aria-labelledby="reliability-heading">
-    <h3 id="reliability-heading">Interfacial mechanics and reliability of functional soft materials</h3>
-    <p>I examine how polymer-network architecture, particle–polymer interactions, and interfacial adhesion govern deformation recovery and long-term durability under repeated mechanical loading and coupled environmental stresses.</p>
+    <h3 id="reliability-heading">Processing–Structure–Property Relationships</h3>
+    <p>I investigate how rheology and processing conditions govern structure formation and particle organization in polymer materials. I seek to understand how the resulting microstructures translate into macroscopic mechanical, viscoelastic, and optical properties.</p>
     <p class="related-projects">
       Related projects:
       {% for project in page.research_project_links.reliability %}
@@ -150,8 +150,8 @@ document.addEventListener("DOMContentLoaded", () => {
   </section>
 
   <section class="about-research-area" aria-labelledby="processing-heading">
-    <h3 id="processing-heading">Processing–structure–property relationships in polymer films and coatings</h3>
-    <p>I seek to connect rheological behavior, coating and printing processes, and micro-/nanoscale morphology with macroscopic mechanical and optical performance, with the broader goal of establishing predictive principles for materials design.</p>
+    <h3 id="processing-heading">Polymer Science &amp; Soft Matter Physics</h3>
+    <p>I am interested in how polymer molecular architecture, network formation, and self-assembly govern material dynamics and properties. My goal is to understand these fundamental principles and apply them to the rational design of functional polymer materials.</p>
     <p class="related-projects">
       Related projects:
       {% for project in page.research_project_links.processing %}
