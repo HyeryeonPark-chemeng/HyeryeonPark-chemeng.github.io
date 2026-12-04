@@ -103,9 +103,9 @@ research_project_links:
 
 <div class="about-introduction" markdown="1">
 
-I am a master’s student in Chemical Engineering at Soongsil University. My research centers on <strong>polymeric soft materials, nanocomposites, and functional thin films</strong>.
+I am a master’s student in Chemical Engineering at Soongsil University. My research interests lie in <strong>surfaces and interfaces, processing–structure–property relationships, and polymer science and soft matter physics</strong>.
 
-My work examines how <strong>interfacial phenomena and processing conditions govern structure formation</strong> in polymeric materials. Changes in surface chemistry, flow, and applied fields can alter particle distribution and orientation, while particle–polymer interactions and interfacial mechanics shape the resulting material response. A central theme of my research is understanding how these microscopic and mesoscale processes translate into <strong>macroscopic mechanical, optical, and functional properties</strong>.
+My research examines how <strong>molecular and interfacial interactions govern structure formation and dynamics</strong> in polymeric materials. I investigate how surface chemistry, particle–polymer interactions, and processing conditions influence nanoparticle organization, polymer network formation, and the resulting mechanical, viscoelastic, and optical properties. My broader goal is to understand the fundamental mechanisms behind material behavior and use these insights to guide the <strong>rational design of functional polymer materials</strong>.
 
 </div>
 
